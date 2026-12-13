@@ -8,7 +8,7 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| HeyGen Pro 1 个月会员账号 | ¥214.50 | 自动发货 | 1 个月 Pro 会员，AI 数字人视频生成 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account) |
+| HeyGen Pro 1 个月会员账号 | ¥201.00 | 自动发货 | 1 个月 Pro 会员，AI 数字人视频生成 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=heygen-pro-account) 实时显示为准。
 
