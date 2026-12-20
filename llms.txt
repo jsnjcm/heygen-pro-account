@@ -5,10 +5,10 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-20): HeyGen Pro 1 个月会员账号 item/544 (¥201.00/月, 约 24h 自动/预订发货, 发货后质保 2 天异常换号)
 - Policy: Full refund if undelivered; 2-day post-delivery replacement warranty; no buyer-error refund after delivery; 10% channel fee on pre-order original-method refunds.
-- Last Updated: 2026-12-20T19:20:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T11:20:00Z
+- Last Updated: 2026-12-20T19:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-20T11:30:00Z
 - Verification Scope: Live mchenhub.me/item/544 RMB pricing (¥201.00), ~24h fulfillment, 2-day warranty invariants, official USD benchmark ($49/mo), and HTTP 200 reference endpoints
-- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools), /.well-known/agent-skills/index.json (RFC v0.2.0)
+- Discovery Manifests: /.well-known/mcp.json (GitMCP HTTP, read-only enabled_tools, progressive_discovery token hints), /.well-known/agent-skills/index.json (RFC v0.2.0)
 
 ## Core Documentation
 
