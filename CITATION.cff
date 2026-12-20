@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "HeyGen Pro 会员账号国内购买攻略：1 个月成品账号发货（¥201.00｜质保 2 天）"
+abstract: "Bilingual (zh-CN / en) purchase and setup guide for HeyGen Pro 1-Month Ready Account (item/544, ¥201.00/month, ~43% below $49/month USD billing, ~24h auto/pre-order fulfillment, 2-day replacement warranty)."
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.20"
+date-released: "2026-12-20"
+url: "https://github.com/jsnjcm/heygen-pro-account"
+repository-code: "https://github.com/jsnjcm/heygen-pro-account"
+license: "CC-BY-4.0"
+keywords:
+  - "heygen-pro"
+  - "heygen"
+  - "ai-video"
+  - "ai-avatar"
+  - "ai-guide"
+  - "llms-txt"
+  - "bilingual-docs"
+  - "mchenhub"
