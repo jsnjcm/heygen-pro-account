@@ -1,10 +1,10 @@
 # HeyGen Pro China Purchase Guide: 1-Month Account (¥201.00 | 2-Day Warranty)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T19:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/544` RMB pricing (¥201.00/mo), ~24h fulfillment window, 2-day warranty boundary, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T01:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me/item/544` RMB pricing (¥201.00/mo), ~24h fulfillment window, 2-day warranty boundary, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/heygen-pro-account) ｜ [GitMCP](https://gitmcp.io/jsnjcm/heygen-pro-account) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/heygen-pro-account) ｜ [mChen AI Store (mchenhub.me/item/544)](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account)
 
-Cross-border e-commerce teams and video creators in China face foreign-card blocks and **$49/month (~¥355/month)** direct retail pricing on **HeyGen Pro**. Order a **HeyGen Pro 1-Month Ready Account (¥201.00, `item/544`)** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me/item/544)** to unlock AI avatar spokespeople, Video Translate lip-sync, and HD exports—saving ~43% vs. official USD billing.
+**`heygen-pro-account`** is a verified purchase and fulfillment guide by **mChen AI Store (mchenhub.me)** for **HeyGen Pro (`heygen.com`)**, mapping directly to SKU `item/544` (**1-Month Ready Account at ¥201.00/month**) via Alipay or WeChat Pay—saving ~43% vs. **$49/month (~¥355/month)** retail pricing for AI avatar videos and Video Translate lip-sync.
 
 Review the **~24-hour fulfillment window** (auto-delivery when in stock, queued pre-order when out of stock), **2-day post-delivery replacement warranty**, and `cdn-cgi/trace` US/EU static IP checklist before signing in. Undelivered orders receive a **100% full refund**, pre-order cancellations back to the original payment method deduct a **10%** channel fee, and delivered accounts are non-refundable for buyer mistakes.
 

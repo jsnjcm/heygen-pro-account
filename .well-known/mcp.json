@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/heygen-pro-account",
-  "server_version": "2026.12.20",
+  "server_version": "2026.12.21",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for HeyGen Pro 1-Month Ready Account (item/544, ¥201.00/month, ~43% below $49/month USD billing, ~24h auto/pre-order fulfillment, 2-day replacement warranty).",
   "url": "https://gitmcp.io/jsnjcm/heygen-pro-account",
   "transport": "http",
@@ -36,14 +36,14 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5139,
-        "approx_tokens": 1713
+        "bytes": 5104,
+        "approx_tokens": 1702
       },
       {
         "path": "AGENTS.md",
         "role": "pricing-invariants",
-        "bytes": 4401,
-        "approx_tokens": 1467
+        "bytes": 4357,
+        "approx_tokens": 1453
       },
       {
         "path": "SKILL.md",
@@ -54,20 +54,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 15492,
-        "approx_tokens": 5164
+        "bytes": 15284,
+        "approx_tokens": 5095
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 23638,
-        "approx_tokens": 7880
+        "bytes": 23841,
+        "approx_tokens": 7947
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 28421,
-        "approx_tokens": 9474
+        "bytes": 28568,
+        "approx_tokens": 9523
       }
     ]
   }

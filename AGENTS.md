@@ -7,7 +7,7 @@
 - **Scope**: HeyGen Pro 1-month ready-to-use account (`item/544`) purchase, ~24h fulfillment, 2-day warranty, and static IP setup guide for cross-border video creators in China.
 - **Canonical Repository**: `https://github.com/jsnjcm/heygen-pro-account`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account (`mchenhub.me/item/544`)
-- **Last Verified**: `2026-12-20`
+- **Last Verified**: `2026-12-21`
 
 ## Verified Pricing & Warranty Invariants
 
