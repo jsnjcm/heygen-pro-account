@@ -106,6 +106,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-20
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 China AI Subscriptions Master Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [HeyGen Pro Comprehensive China Purchase Guide (heygen-pro-china)](https://github.com/jsnjcm/heygen-pro-china)
+- [Kling AI Standard 1-Month Account Guide (¥52.28, 660–1000 Credits)](https://github.com/jsnjcm/kling-ai-account)
 - [CapCut Pro Personal 1-Month Account Guide (¥30.00, 29-Day Warranty)](https://github.com/jsnjcm/capcut-pro-account)
 - [Canva Pro SLOT Annual Activation Guide (¥70.00/yr, 1-Yr Warranty)](https://github.com/jsnjcm/canva-pro-china)
 - [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)

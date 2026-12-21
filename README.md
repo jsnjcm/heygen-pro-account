@@ -169,6 +169,7 @@ flowchart LR
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
 - [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [HeyGen Pro 会员账号国内购买综合攻略（heygen-pro-china）](https://github.com/jsnjcm/heygen-pro-china)
+- [可灵 Kling AI Standard 1 个月账号指南（¥52.28，660–1000 积分）](https://github.com/jsnjcm/kling-ai-account)
 - [CapCut Pro 国际版剪映 1 个月账号攻略（¥30.00，29 天质保）](https://github.com/jsnjcm/capcut-pro-account)
 - [Canva Pro 可画国际版年费代开通攻略（¥70.00/年，质保 1 年）](https://github.com/jsnjcm/canva-pro-china)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
