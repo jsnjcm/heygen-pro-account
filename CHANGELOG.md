@@ -8,6 +8,10 @@ All notable pricing verifications, fulfillment/warranty policy updates, and docu
 - **2026-12-20（同步全系双语 GEO 规范并校准 `item/544` 2 天质保与 24h 排期边界）**：对照实时 `mchenhub.me/item/544` 核验 **¥201.00/月**（较官方 $49/月省约 43%）、现货自动发货与零库存预订约 24 小时发出及 **发货后 2 天质保换号（发货后买错/不会用一律不退）** 规则，移除未推送仓库死链并补全 `README.en.md`、`llms-full.txt`、`AGENTS.md`、`CLAUDE.md`、`.cursorrules`、`.github/copilot-instructions.md`、`CITATION.cff`、`SKILL.md`、`LICENSE`、`CHANGELOG.md`、`.gitattributes`、`.repomixignore`、`context7.json`、`.well-known/mcp.json`、`.well-known/agent-skills/index.json` 与 `examples/check-proxy-exit.*`。
 - **2026-12-20（初始化仓库并接入点击追踪）**：上线 `heygen-pro-account` 初始 `README.md`、`llms.txt` 与 `.meta.json`，并同步 `mchenhub.me/item/544` `¥201.00` 售价与 Workers 跳转参数。
 
+## 2026-12-21 (Entity-Rich Link Anchors & CLI Before/After Context)
+
+- **docs(seo)**: Eliminated generic link anchors (`Guide`, `攻略`, `订单查询`, `专题攻略`) with entity-rich anchor text and framed every `cdn-cgi/trace` CLI block in `README.md`, `README.en.md`, `docs/troubleshooting-errors.md`, and `llms-full.txt` with explicit stdout and `Exit 0/1` interpretation, refreshing `llms.txt` and `.well-known/mcp.json` (`2026-12-21T13:30:00+08:00`).
+
 ## 2026-12-21 (Google AI Mode Digest Tuning)
 
 - **docs(seo)**: Tuned `README.en.md` core digest length into the 800–1,500 word Google AI Mode sweet spot with a 40–110 word Answer Capsule inside the top 30%, linking deep matrices to [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md), and refreshed `README.md`, `llms.txt`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:35:00+08:00`).
