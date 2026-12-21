@@ -1,12 +1,12 @@
 # HeyGen Pro China Purchase Guide: 1-Month Account (¥201.00 | 2-Day Warranty) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`heygen-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month ready-to-use account (`item/544`) purchase, ~24h fulfillment, 2-day warranty, and static IP setup guide for cross-border video creators in China. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - HeyGen Pro 1个月会员账号 (`item/544`): **¥201.00 / 月** (~43% below official $49/month ~¥355/mo; auto-delivery when in stock, queued pre-order when out of stock, ~24 hours fulfillment wait—do not order if urgent)
 - 质保 2 天：现货订单自付款时间起算、预订单自发货时间起算 2 天内账号异常经核实后换号；发货 2 天后不质保。

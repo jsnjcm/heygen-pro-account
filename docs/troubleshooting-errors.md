@@ -1,12 +1,12 @@
 # HeyGen Pro China Purchase Guide: 1-Month Account (¥201.00 | 2-Day Warranty) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`heygen-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month ready-to-use account (`item/544`) purchase, ~24h fulfillment, 2-day warranty, and static IP setup guide for cross-border video creators in China. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 Lock a clean static overseas residential IP (no CN/HK/MO/RU) with `warp=off` and an isolated browser profile.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 **2026-12-20** 核验，**HeyGen Pro 1 个月成品账号（¥201.00，item/544）** 支持下单后约 24 小时发货与发货后 2 天质保换号；登录报错或支付拦截可通过静态住宅全局代理与独立浏览器环境规避。
 
@@ -60,7 +60,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **一号一环境防风控**：为每个 HeyGen Pro 账号绑定独立 Chrome Profile 与单一固定海外静态住宅 IP（美/欧/日/新），开启全局代理，避免短时间多设备多地区切换登录。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these answers summarize `mchenhub.me/item/544` fulfillment timing (~24h), the 2-day replacement warranty, post-delivery non-refundable terms, and static proxy requirements vs. $49/mo official billing.
 
