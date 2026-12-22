@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/heygen-pro-account",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) purchase and setup guide for HeyGen Pro 1-Month Ready Account (item/544, ¥201.00/month, ~43% below $49/month USD billing, ~24h auto/pre-order fulfillment, 2-day replacement warranty).",
   "url": "https://gitmcp.io/jsnjcm/heygen-pro-account",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 5304,
-        "approx_tokens": 1326
+        "bytes": 5875,
+        "approx_tokens": 1469
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 7857,
-        "approx_tokens": 1965
+        "bytes": 8878,
+        "approx_tokens": 2220
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 28693,
-        "approx_tokens": 7174
+        "bytes": 29047,
+        "approx_tokens": 7262
       },
       {
         "path": "llms-full.txt",
