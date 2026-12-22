@@ -12,7 +12,14 @@
   "capabilities": {
     "tools": true,
     "resources": true,
-    "prompts": false
+    "prompts": false,
+    "extensions": {
+      "io.modelcontextprotocol/skills": {
+        "directoryRead": false,
+        "progressive_disclosure": true,
+        "default_entry": "skill://heygen-pro-account/SKILL.md"
+      }
+    }
   },
   "authentication": {
     "required": false
@@ -36,8 +43,8 @@
       {
         "path": "llms.txt",
         "role": "curated-index",
-        "bytes": 5446,
-        "approx_tokens": 1362
+        "bytes": 5534,
+        "approx_tokens": 1384
       },
       {
         "path": "AGENTS.md",
@@ -72,15 +79,23 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 28722,
-        "approx_tokens": 7181
+        "bytes": 28693,
+        "approx_tokens": 7174
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 33805,
-        "approx_tokens": 8452
+        "bytes": 33821,
+        "approx_tokens": 8456
       }
-    ]
+    ],
+    "skills": {
+      "spec": "SEP-2640",
+      "llms_txt_section": "## Skills",
+      "index": ".well-known/agent-skills/index.json",
+      "uri": "skill://heygen-pro-account/SKILL.md",
+      "summary": "HeyGen Pro 1-Month Account (¥201.00, item/544, 2-day warranty) via mchenhub.me. Load SKILL.md for delivery SLA, proxy exit & refund rules.",
+      "summary_approx_tokens": 35
+    }
   }
 }

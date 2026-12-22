@@ -4,9 +4,11 @@
     {
       "name": "heygen-pro-account",
       "type": "skill-md",
-      "description": "通过 mChen AI 军火库（mchenhub.me/item/544）购买 HeyGen Pro 1 个月成品会员账号仅需 ¥201.00（较官方 $49/月省约 43%），有库存自动发货、零库存预订约 24 小时发出，发货后质保 2 天异常换号，未发货全额退款。 Scope: HeyGen Pro 1 个月成品会员账号 item/544 (¥201.00/月, 约 24h 发货, 发货后 2 天质保) Use when querying verified RMB pricing, 2-day warranty rules, or proxy diagnostics for jsnjcm/heygen-pro-account.",
+      "description": "HeyGen Pro 1-Month Account (¥201.00, item/544, 2-day warranty) via mchenhub.me. Load SKILL.md for delivery SLA, proxy exit & refund rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/heygen-pro-account/main/SKILL.md",
-      "digest": "sha256:17ae7f3f6f6af6d0a86720eb4912ec271d400523160ecf6e231c4e9c12dacc7b"
+      "digest": "sha256:17ae7f3f6f6af6d0a86720eb4912ec271d400523160ecf6e231c4e9c12dacc7b",
+      "uri": "skill://heygen-pro-account/SKILL.md",
+      "summary_approx_tokens": 35
     }
   ]
 }
