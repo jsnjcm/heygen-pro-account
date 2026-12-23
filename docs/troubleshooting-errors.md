@@ -1,7 +1,7 @@
 # HeyGen Pro China Purchase Guide: 1-Month Account (¥201.00 | 2-Day Warranty) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/item/544?r=heygen-pro-account)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`heygen-pro-account`** maintained by **mChen AI Store (mchenhub.me)**. Scope: HeyGen Pro 1-month ready-to-use account (`item/544`) purchase, ~24h fulfillment, 2-day warranty, and static IP setup guide for cross-border video creators in China. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
